@@ -50,6 +50,7 @@ module "control_plane" {
 | `vm_names`              | Nomes das VMs criadas                        |
 | `public_ip_addresses`   | IPs públicos, na mesma ordem das VMs         |
 | `private_ip_addresses`  | IPs privados, na mesma ordem das VMs         |
+| `nic_ids`               | IDs das NICs, na mesma ordem das VMs — útil pra associar a um backend pool de Load Balancer |
 
 ## Detalhes de implementação
 

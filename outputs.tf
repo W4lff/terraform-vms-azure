@@ -9,3 +9,7 @@ output "public_ip_addresses" {
 output "private_ip_addresses" {
   value = azurerm_network_interface.this[*].private_ip_address
 }
+
+output "nic_ids" {
+  value = azurerm_network_interface.this[*].id
+}
